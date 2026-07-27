@@ -21,7 +21,8 @@
 </div>
 
 ---
-
+## Live Demo
+https://spendwise-tracker-ai.netlify.app/
 ## 📸 Screenshots
 
 <h3 align="center">Splash & Home</h3>
